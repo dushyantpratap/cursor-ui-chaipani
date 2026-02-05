@@ -512,7 +512,6 @@ body {
   background-color: #1b1913;
 }
 #learn3333 {
-
   color: red;
 
   font-size: 18px;
@@ -588,24 +587,21 @@ body {
   background: #1b1913;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-  
- 
 }
-.tea{
+.tea {
   padding-top: 80px;
-   margin-left: 110px;
-   line-height: 1.6;
+  margin-left: 110px;
+  line-height: 1.6;
 }
 
-
-.copyright{
+.copyright {
   width: 100%;
   height: 50px;
-  
+
   margin-left: 110px;
-  
+
   display: flex;
   gap: 40px;
-  align-items:center;
+  align-items: center;
   text-align: center;
 }
